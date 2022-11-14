@@ -13,7 +13,7 @@ We'll follow up with you to schedule a time to meet.
 # Areas of Research
 
 ### Civic Technology
-This research area is led by Lindsey Schwartz and Nic Weber
+This research area is led by Eva Maxfield Brown and Nic Weber
 - **[Council Data Project](https://councildataproject.org/)** - for the last five years we have been building infrastructure that makes it easier to interact with local government officials. We are currently looking for students interested in data engineering, machine-learning, visualization, or front-end development to work on research projects related to CDP. 
 - **Wifi Hacking as Cybersecurity Education** - With a generous grant from the IMLS we are working on out-reach and instruction through hardware. This project help people understand security through building and developing their own micro-controller for hacking wifi connectivity ([see a nice write up in Verge about this recently](https://www.theverge.com/23438967/hakcat-wifi-nugget-hacking-open-source-hak5)). This is a good project if you are interested in hardware, and participatory research, education, or community development. 
 
